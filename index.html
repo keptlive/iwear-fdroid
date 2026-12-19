@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>iWear Link &amp; OffGrid Watch — F-Droid Repository</title>
+<title>iWear Link &amp; OffGrid Watch Suite — F-Droid Repository</title>
 <style>
   :root {
     --bg: #070b10; --card: #111822; --hi: #182231; --line: #243347;
-    --text: #f2f6fa; --muted: #8ea1b5; --cyan: #38bdf8; --emerald: #34d399; --amber: #f59e0b;
+    --text: #f2f6fa; --muted: #8ea1b5; --cyan: #38bdf8; --emerald: #34d399; --blue: #3b82f6; --amber: #f59e0b;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     background: var(--bg); color: var(--text); line-height: 1.55; padding: 24px 16px 56px;
   }
-  .wrap { max-width: 820px; margin: 0 auto; }
+  .wrap { max-width: 960px; margin: 0 auto; }
   .hero {
     background: linear-gradient(145deg, #101925, #0b1119);
     border: 1px solid var(--line); border-radius: 20px; padding: 26px;
@@ -30,12 +30,13 @@
   p.lead { margin: 0 0 16px; color: var(--muted); }
   .actions { display: flex; flex-wrap: wrap; gap: 10px; }
   @media (max-width: 640px) { .actions { justify-content: center; } }
-  a.btn, button.btn {
+  a.btn {
     display: inline-flex; align-items: center; gap: 8px; text-decoration: none; cursor: pointer;
-    font-weight: 700; font-size: 0.92rem; padding: 10px 16px; border-radius: 12px;
+    font-weight: 700; font-size: 0.9rem; padding: 9px 14px; border-radius: 12px;
     border: 1px solid var(--line); background: var(--hi); color: var(--text);
   }
   a.btn.primary { background: var(--cyan); color: #061018; border-color: var(--cyan); }
+  a.btn.blue { background: var(--blue); color: #ffffff; border-color: var(--blue); }
   a.btn.green { background: var(--emerald); color: #061018; border-color: var(--emerald); }
   .qr-box {
     background: #ffffff; padding: 12px; border-radius: 16px; width: 176px; text-align: center;
@@ -51,21 +52,20 @@
     background: #080d14; border: 1px solid #1c2a3a; color: var(--cyan);
     word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8rem;
   }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
-  @media (max-width: 680px) { .grid { grid-template-columns: 1fr; } }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 22px; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
   .app {
     background: var(--card); border: 1px solid var(--line); border-radius: 18px;
-    padding: 20px; display: flex; flex-direction: column; gap: 12px;
+    padding: 18px; display: flex; flex-direction: column; gap: 12px;
   }
-  .app-head { display: flex; align-items: center; gap: 14px; }
-  .app-head img { width: 64px; height: 64px; border-radius: 16px; border: 1px solid var(--line); }
-  .app-head h2 { margin: 0; font-size: 1.18rem; }
-  .app-head .sub { font-size: 0.8rem; color: var(--muted); font-family: ui-monospace, monospace; }
-  .app ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.88rem; }
+  .app-head { display: flex; align-items: center; gap: 12px; }
+  .app-head img { width: 58px; height: 58px; border-radius: 14px; border: 1px solid var(--line); }
+  .app-head h2 { margin: 0; font-size: 1.1rem; }
+  .app-head .sub { font-size: 0.76rem; color: var(--muted); font-family: ui-monospace, monospace; }
+  .app ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.85rem; }
   .app li { margin-bottom: 4px; }
   .app-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
   footer { margin-top: 28px; text-align: center; color: var(--muted); font-size: 0.82rem; }
-  footer a { color: var(--cyan); text-decoration: none; }
 </style>
 </head>
 <body>
@@ -73,9 +73,9 @@
   <div class="hero">
     <div>
       <span class="badge">Signed F-Droid v1 &amp; v2 Repository · MIT Open Source</span>
-      <h1>iWear Link &amp; OffGrid Watch</h1>
+      <h1>iWear Link &amp; OffGrid Watch Suite</h1>
       <p class="lead">
-        Standalone Wear OS 3/4/5 smartwatch apps by <strong>keptlive</strong> — connect Galaxy Watch 4/5/6/7 &amp; Pixel Watch directly to iPhone with zero iOS app, plus off-grid Heltec V4 LoRa mesh messaging. Zero cloud servers, zero trackers.
+        Three linked standalone Wear OS 3/4/5/6 smartwatch apps by <strong>keptlive</strong> — pair Galaxy Watch &amp; Pixel Watch directly to iPhone with zero iOS app, plus clean off-grid LoRa messaging and Heltec V4 radio management. Zero cloud servers, zero trackers.
       </p>
       <div class="actions">
         <a class="btn primary" href="fdroidrepos://keptlive.github.io/iwear-fdroid/repo?fingerprint=57CF9202718690C424103C15DC8D52260E67A9E2087E4070EBB14B0F4875988B">Add to F-Droid / Droid-ify</a>
@@ -102,18 +102,17 @@
         <img src="repo/com.iwearlink.watch/en-US/icon.png" alt="iWear Link Pro icon" />
         <div>
           <h2>iWear Link Pro</h2>
-          <div class="sub">com.iwearlink.watch · v2.1.0</div>
+          <div class="sub">com.iwearlink.watch · v2.1.1</div>
         </div>
       </div>
       <ul>
-        <li>Apple ANCS notifications &amp; incoming call Answer/Decline + Galaxy Watch BLE cache hardening + Find My iPhone</li>
-        <li>Apple AMS Now Playing media &amp; volume controls</li>
-        <li>Zero-app Bluetooth HID iPhone Camera Shutter (3s/5s/10s timer, burst &amp; slide clicker)</li>
+        <li>Apple ANCS notifications &amp; call Answer/Decline + Galaxy Watch BLE hardening + Find My iPhone</li>
+        <li>Apple AMS media &amp; zero-app Bluetooth HID Camera Shutter / slide clicker</li>
         <li>Standalone HR/Steps/GPS workouts + offline .m4a Voice Memos exported to iPhone Safari via local Wi-Fi QR</li>
         <li>Native Wear OS Tile &amp; iPhone Battery Watch Face Complication</li>
       </ul>
       <div class="app-links">
-        <a class="btn primary" href="repo/com.iwearlink.watch_3.apk">Download APK</a>
+        <a class="btn primary" href="repo/com.iwearlink.watch_4.apk">Download APK</a>
         <a class="btn" href="https://github.com/keptlive/iwear-link">Source</a>
         <a class="btn" href="privacy-iwear-link.html">Privacy</a>
       </div>
@@ -121,21 +120,41 @@
 
     <div class="app">
       <div class="app-head">
-        <img src="repo/com.iwearlink.offgrid/en-US/icon.png" alt="OffGrid Watch icon" />
+        <img src="repo/com.iwearlink.messages/en-US/icon.png" alt="OffGrid Messages icon" />
         <div>
-          <h2>OffGrid Watch</h2>
-          <div class="sub">com.iwearlink.offgrid · v1.1.0</div>
+          <h2>OffGrid Messages</h2>
+          <div class="sub">com.iwearlink.messages · v1.0.0</div>
         </div>
       </div>
       <ul>
-        <li>Standalone Wear OS LoRa BLE messenger for Heltec V4 &amp; RNode radios (Nordic UART KISS + Meshtastic detect)</li>
-        <li>FCC Part 15.247 DTS preset (918.5 MHz SF12/500 kHz) &amp; live RSSI/SNR telemetry</li>
-        <li>Quick wrist chat pills, voice dictation, heard peers &amp; Demo Loopback mode</li>
-        <li>Native Wear OS Tile + 1-tap suite link to iWear Link Pro</li>
-        <li>Zero INTERNET and zero LOCATION permissions</li>
+        <li>Traditional Wear OS Messages inbox with Start Chat, Contacts list &amp; 1-tap Add from Heard Nearby</li>
+        <li>Clean blue/dark SMS-style bubble threads for 1-on-1 DMs &amp; Town Group over LoRa</li>
+        <li>Direct silent BLE auto-connect to your Heltec V4 radio + voice dictation &amp; Smart Replies</li>
+        <li>Native Wear OS Tile + zero INTERNET permission</li>
       </ul>
       <div class="app-links">
-        <a class="btn green" href="repo/com.iwearlink.offgrid_2.apk">Download APK</a>
+        <a class="btn blue" href="repo/com.iwearlink.messages_1.apk">Download APK</a>
+        <a class="btn" href="https://github.com/keptlive/offgrid-messages">Source</a>
+        <a class="btn" href="privacy-offgrid-messages.html">Privacy</a>
+      </div>
+    </div>
+
+    <div class="app">
+      <div class="app-head">
+        <img src="repo/com.iwearlink.offgrid/en-US/icon.png" alt="OffGrid Radio icon" />
+        <div>
+          <h2>OffGrid Radio</h2>
+          <div class="sub">com.iwearlink.offgrid · v2.0.0</div>
+        </div>
+      </div>
+      <ul>
+        <li>Dedicated Heltec V4 / RNode BLE radio manager, pairing &amp; live RSSI/SNR/role telemetry</li>
+        <li>Callsign, active channel &amp; FCC Part 15.247 DTS (918.5 MHz SF12/500 kHz) RF config</li>
+        <li>Heard Mesh Peers list, RF Ping diagnostics &amp; 1-tap BLE handoff to OffGrid Messages</li>
+        <li>Native Wear OS Tile + zero INTERNET permission</li>
+      </ul>
+      <div class="app-links">
+        <a class="btn green" href="repo/com.iwearlink.offgrid_3.apk">Download APK</a>
         <a class="btn" href="https://github.com/keptlive/offgrid-watch">Source</a>
         <a class="btn" href="privacy-offgrid-watch.html">Privacy</a>
       </div>
@@ -144,7 +163,7 @@
 
   <footer>
     Works with <strong>F-Droid</strong>, <strong>Droid-ify</strong>, <strong>Neo Store</strong>, <strong>Obtainium</strong>, and direct Wear OS ADB sideloading.<br />
-    Independent open-source project; not affiliated with Apple Inc. or Samsung Electronics.
+    Independent open-source suite; not affiliated with Apple Inc. or Samsung Electronics.
   </footer>
 </div>
 </body>
